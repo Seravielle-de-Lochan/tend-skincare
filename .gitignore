@@ -1,0 +1,15 @@
+.env*
+*.key
+*.mp3
+*.wav
+*.m4a
+*.ogg
+*.webm
+*.json
+*.tar
+*.zip
+*.bundle
+.openai/
+__pycache__/
+.venv/
+.DS_Store
